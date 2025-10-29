@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحة جابر إبراهيم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    /* فقاعات الخلفية */
+    .bubbles {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .bubble {
+      position: absolute;
+      bottom: -150px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 50%;
+      animation: rise 15s infinite ease-in;
+    }
+
+    @keyframes rise {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-1200px) scale(1.3);
+        opacity: 0;
+      }
+    }
+
+    /* البطاقه */
+    .card {
+      position: relative;
+      background: white;
+      color: #111;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+      padding: 30px;
+      max-width: 400px;
+      width: 100%;
+      transition: 0.4s;
+      z-index: 2;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 4px solid #2563eb;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.8em;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .about, .skills, .traits {
+      background-color: #f3f4f6;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 20px;
+      color: #333;
+      font-size: 0.95em;
+    }
+
+    .skills div {
+      margin-bottom: 10px;
+      text-align: left;
+    }
+
+    .progress {
+      background: #ddd;
+      border-radius: 10px;
+      height: 10px;
+      overflow: hidden;
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      background: linear-gradient(90deg, #2563eb, #1e3a8a);
+    }
+
+    .links a {
+      display: inline-block;
+      margin: 8px;
+      font-size: 1.2em;
+      color: white;
+      background-color: #2563eb;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      line-height: 45px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      background-color: #1e40af;
+      transform: scale(1.1);
+    }
+
+    @media (max-width: 500px) {
+      .card {
+        padding: 20px;
+      }
+      h1 {
+        font-size: 1.5em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bubbles">
+    <div class="bubble" style="width: 40px; height: 40px; left: 10%; animation-delay: 0s;"></div>
+    <div class="bubble" style="width: 25px; height: 25px; left: 25%; animation-delay: 2s;"></div>
+    <div class="bubble" style="width: 60px; height: 60px; left: 40%; animation-delay: 4s;"></div>
+    <div class="bubble" style="width: 20px; height: 20px; left: 55%; animation-delay: 1s;"></div>
+    <div class="bubble" style="width: 45px; height: 45px; left: 70%; animation-delay: 3s;"></div>
+    <div class="bubble" style="width: 30px; height: 30px; left: 85%; animation-delay: 5s;"></div>
+  </div>
+
+  <div class="card">
+    <img src="123.jpg" alt="صورتك">
+    <h1>جابر إبراهيم</h1>
+    <p>مبرمج ومتعلم شغوف بالتقنية 👨‍💻</p>
+
+    <div class="about">
+      <h3>نبذة عني</h3>
+      <p>
+        أنا جابر إبراهيم، مهتم بعالم البرمجة والتقنية الحديثة.  
+        أتعلم تطوير الويب باستخدام HTML وCSS وJavaScript،  
+        وأسعى لتطوير مهاراتي في بناء تطبيقات مفيدة وسهلة الاستخدام.  
+        أحب مساعدة الآخرين وتعلم كل ما هو جديد في عالم التكنولوجيا.
+      </p>
+    </div>
+
+    <div class="skills">
+      <h3>مهاراتي</h3>
+      <div>HTML <div class="progress"><span style="width: 90%;"></span></div></div>
+      <div>CSS <div class="progress"><span style="width: 85%;"></span></div></div>
+      <div>JavaScript <div class="progress"><span style="width: 60%;"></span></div></div>
+    </div>
+
+    <div class="traits">
+      <h3>صفاتي الشخصية</h3>
+      <ul style="text-align: right; list-style: none; padding-right: 0;">
+        <li>💡 الطموح</li>
+        <li>🧠 حب التعلم</li>
+        <li>🤝 التعاون</li>
+        <li>🎯 التركيز والإصرار</li>
+        <li>💬 التواصل الجيد</li>
+      </ul>
+    </div>
+
+    <div class="links">
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="mailto:gaberibrahim36@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://wa.me/201004104298" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+
+</body>
+</html>
